@@ -1,0 +1,6 @@
+{
+  "name": "AI Master 100",
+  "description": "Multi-agent AI workspace with 100 specialized AI assistants, automatic Master AI task routing, coding verification pipeline, multimodal file & ZIP project tools, and bilingual Bangla/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
